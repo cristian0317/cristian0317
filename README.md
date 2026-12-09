@@ -1,16 +1,21 @@
-## Hi there 👋
+# ¡Hola! Soy Cristian Ortiz 👋
 
-<!--
-**cristian0317/cristian0317** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Técnico Superior Universitario en Desarrollo de Software Multiplataforma**  
+💻 Desarrollador enfocado en crear aplicaciones web y móviles funcionales, escalables y centradas en el usuario.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mí
+- 🌱 Construyendo soluciones multiplataforma y fortaleciendo mi portafolio con proyectos independientes y académicos.
+- 💡 Experiencia en el desarrollo de aplicaciones completas (Frontend, Backend y Móvil).
+- 🤝 Abierto a colaborar en proyectos de desarrollo de software y nuevas oportunidades profesionales.
+
+---
+
+### 🛠️ Tecnologías principales
+
+![Flutter](https://shields.io)
+![React](https://shields.io)
+![Laravel](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
