@@ -14,12 +14,4 @@
 
 ### 🛠️ Tecnologías principales
 
-
-
-<p align="left">
-  <img src="https://githubusercontent.com" alt="Flutter" width="45" height="45"/>
-  <img src="https://githubusercontent.com" alt="React" width="45" height="45"/>
-  <img src="https://githubusercontent.com" alt="Laravel" width="45" height="45"/>
-  <img src="https://githubusercontent.com" alt="Git" width="45" height="45"/>
-  <img src="https://githubusercontent.com" alt="GitHub" width="45" height="45"/>
-</p>
+`Flutter` `Dart` `React` `JavaScript` `Laravel` `PHP` `Git` `GitHub`
