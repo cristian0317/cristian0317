@@ -14,8 +14,6 @@
 
 ### 🛠️ Tecnologías principales
 
-![Flutter](https://shields.io)
-![React](https://shields.io)
-![Laravel](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+
+
+[![Mis Tecnologías](https://skillicons.dev)](https://skillicons.dev)
